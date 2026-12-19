@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+y.py.bak-*
+y.py.bak
+.venv/
+.vscode/
