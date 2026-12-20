@@ -10,7 +10,7 @@ Il tient dans un seul fichier Python 3 et ne nécessite aucune dépendance Pytho
 Environnement testé : Nobara 43, KDE et Konsole.
 
 <img width="1920" height="1080" alt="Screenshot_20261220_000358" src="https://github.com/user-attachments/assets/3d7be848-1458-4b29-8a80-ca3cf32bbf60" />
-
+ Vidéo de présentation : https://youtu.be/181liWoPZSg
 
 ## Fonctionnalités
 
